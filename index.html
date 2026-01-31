@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Closingan — Tuker Kado (1–60)</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-title">TUKER KADO</div>
+        <div class="brand-sub">Klik kartu 1–60 → popup pertanyaan</div>
+      </div>
+
+      <div class="stats">
+        <div class="stat">Sisa: <b id="remainingCount">—</b></div>
+        <div class="stat">Terakhir: <b id="currentNum">—</b></div>
+      </div>
+
+      <div class="controls">
+        <button id="btnSpin" class="btn">🎲 Acak</button>
+        <button id="btnFullscreen" class="btn secondary">⛶ Fullscreen</button>
+        <button id="btnReset" class="btn danger">↺ Reset</button>
+      </div>
+    </header>
+
+    <main class="main">
+      <div id="grid" class="grid" aria-label="Kartu nomor 1 sampai 60"></div>
+    </main>
+
+    <!-- Modal pertanyaan -->
+    <div id="modalOverlay" class="overlay">
+      <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-head">
+          <div>
+            <div id="modalTitle" class="modal-title">
+              Nomor <span id="modalNumber">—</span>
+            </div>
+            <div id="modalBadge" class="modal-badge">Pertanyaan</div>
+          </div>
+
+          <div class="modal-actions">
+            <button id="btnNext" class="btn secondary">🎲 Next (acak)</button>
+            <button id="btnClose" class="btn">✕ Tutup</button>
+          </div>
+        </div>
+
+        <div class="modal-body">
+          <div id="modalQuestion" class="question">—</div>
+        </div>
+
+        <div class="modal-foot">
+          <div class="mini">Klik area gelap untuk tutup • Tombol “Acak” ambil nomor yang belum keluar</div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./questions.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
